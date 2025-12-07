@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  soketi:
+  - apiVersion: v2
+    appVersion: 1.6.0
+    created: "2025-12-07T13:29:44.663803+01:00"
+    description: Run soketi/soketi in your Kubernetes cluster using this Helm chart.
+    digest: e5d2b2c3ae7f383ec49a0eb0c83aa0ace695e9db114b16c58669ad0f6f73c8f7
+    name: soketi
+    type: application
+    urls:
+    - https://alchemy-fr.github.io/helm-dependencies-dev/soketi-2.0.0.tgz
+    version: 2.0.0
+generated: "2025-12-07T13:29:44.662177+01:00"
